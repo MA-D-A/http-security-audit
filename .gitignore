@@ -1,0 +1,4 @@
+readme.md
+test_auditor.py
+__pycache__/
+*.pyc
