@@ -79,7 +79,6 @@ Each finding carries `header`, `status` (`pass`/`warn`/`fail`), `severity`
 python -m unittest test_auditor -v
 ```
 
-27 tests, no network access required.
 
 ## Layout
 
